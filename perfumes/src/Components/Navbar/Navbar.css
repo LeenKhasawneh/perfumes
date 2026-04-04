@@ -1,0 +1,14 @@
+.nav{
+    display: flex;
+    justify-content: space-between;
+    padding: 1rem;
+    position: sticky;
+    background-color: rgb(187, 177, 161);
+    color: black;
+    z-index: 1000;
+}
+
+.links{
+    display: flex;
+    gap: 20px;
+}
