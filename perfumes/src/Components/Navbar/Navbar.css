@@ -1,14 +1,54 @@
-.nav{
-    display: flex;
-    justify-content: space-between;
-    padding: 1rem;
-    position: sticky;
-    background-color: rgb(187, 177, 161);
-    color: black;
-    z-index: 1000;
+.nav {
+  width: 100vw;
+  height: 80px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  position: sticky;
+  top: 0;
+  background-color: rgb(199, 109, 139);
+  /* color: rgb(255, 255, 255); */
+  z-index: 1000;
 }
 
-.links{
-    display: flex;
-    gap: 20px;
+.logo h1 {
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  color: white;
+  font-size: 40px;
+  /* width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  object-fit: cover; */
+}
+.nav-links {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 100px;
+  align-items: center;
+  margin-right: 180px;
+}
+.nav-links a {
+  text-decoration: none;
+  font-size: 25px;
+  font-weight: 500;
+  color: rgb(255, 255, 255);
+  position: relative;
+  transition: 0.3s;
+}
+
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 0%;
+  height: 2px;
+  background-color: pink;
+  transition: 0.3s;
+}
+.nav-links a:hover {
+    color:rgb(173, 142, 173);
 }
